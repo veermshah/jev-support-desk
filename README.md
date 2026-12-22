@@ -1,5 +1,9 @@
 # jev-support-desk
 
+[![jev-support-desk demo](media/demo.gif)](media/demo.mp4)
+
+[Watch the 21-second demo](media/demo.mp4)
+
 Developer-support queue tooling built on [TypeSafe's Jev](https://docs.typesafe.ai). It covers the
 parts of a support shift that are judgment calls (which queue, how bad, is the customer blocked, does
 engineering need to look) and keeps the rest (thresholds, priorities, SLAs, dates) in plain code.

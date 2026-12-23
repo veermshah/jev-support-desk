@@ -1,5 +1,9 @@
 # jev-support-desk
 
+[![A 1950s-style cartoon mail room sorts support tickets and hands the unsure ones to a person](docs/film-preview.webp)](https://www.veermshah.com/projects/jev-support-desk/#film)
+
+[Watch the film with sound](https://www.veermshah.com/projects/jev-support-desk/#film) (0:45).
+
 Developer-support queue tooling built on [TypeSafe's Jev](https://docs.typesafe.ai). It covers the
 parts of a support shift that are judgment calls (which queue, how bad, is the customer blocked, does
 engineering need to look) and keeps the rest (thresholds, priorities, SLAs, dates) in plain code.
